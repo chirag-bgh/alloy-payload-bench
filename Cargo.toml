@@ -1,0 +1,16 @@
+[package]
+name = "alloy_payload_bench"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+criterion = "0.5"
+alloy-rpc-types-engine = { version= "0.13", features = ["ssz"] }
+alloy-primitives = { version = "0.8.22", default-features = false }
+ethereum_ssz = "0.8"
+ethereum_ssz_derive = "0.8"
+flate2 = "1.0"
+
+[[bench]]
+name = "signed_bid_submission"
+harness = false
